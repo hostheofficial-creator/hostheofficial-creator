@@ -1,4 +1,4 @@
-<img src="banner.jpg" width="100%" alt="Hossein Hosseini. Vom Koch zur IT. IT-Techniker in Ausbildung, Graz.">
+<img src="banner.svg" width="100%" alt="Hossein Hosseini. Vom Koch zur IT. IT-Techniker in Ausbildung, Graz.">
 
 ### Hallo, ich bin Hossein.
 
@@ -10,15 +10,15 @@ Sieben Jahre lang habe ich in der Gastronomie gearbeitet, auch als Küchenchef. 
 
 <table>
 <tr>
-<td width="50%"><img src="syssnap.jpg" alt="SysSnap zeigt die Daten eines PCs in einem Fenster"></td>
+<td width="50%"><img src="syssnap.svg" alt="SysSnap: ein Monitor mit Lupe"></td>
 <td width="50%"><h3>SysSnap</h3>Liest Hardware, Windows, Netzwerk und Sicherheit eines PCs in wenigen Sekunden aus. Ohne Installation, ohne Adminrechte.<br><br><sub>C# · Windows 10 und 11</sub></td>
 </tr>
 <tr>
 <td width="50%"><h3>Helios</h3>Mein eigener KI-Assistent. Er läuft komplett auf meinem PC und versteht Text und Sprache.<br><br><sub>LM Studio · Qwen · in Entwicklung</sub></td>
-<td width="50%"><img src="helios.jpg" alt="Das Helios-Symbol"></td>
+<td width="50%"><img src="helios.svg" alt="Helios: eine Sonne aus Nervenzellen"></td>
 </tr>
 <tr>
-<td width="50%"><img src="automationen.jpg" alt="Zahnräder, Preisverlauf und eine Telegram-Nachricht"></td>
+<td width="50%"><img src="preiswaechter.svg" alt="Preiswächter: ein Preisverlauf und eine Telegram-Nachricht"></td>
 <td width="50%"><h3>Preiswächter</h3>Sucht jeden Tag die besten Preise für eine Grafikkarte und schickt sie an Telegram. Läuft auf GitHub, mein PC bleibt aus.<br><br><sub>Python · GitHub Actions · Telegram</sub></td>
 </tr>
 </table>
