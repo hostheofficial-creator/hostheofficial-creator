@@ -27,15 +27,15 @@ Der Code ist im Moment noch privat. Gebaut habe ich die Projekte mit Unterstütz
 
 ## Was ich kann
 
-| | |
-|---|---|
-| **Hardware** | PCs zusammenbauen, Fehler finden und beheben |
-| **Systeme** | Windows, macOS, Ubuntu |
-| **Netzwerk** | Router, Switches, DNS, DHCP, Packet Tracer |
-| **Server** | eigener Testserver mit Ubuntu und Apache 2 |
-| **Gelernt** | Kurs zu CompTIA Network+ abgeschlossen |
-| **Lerne gerade** | Linux+, Python |
-| **Ziel** | Security+ bis Ende 2027 |
+<table>
+<tr><td><b>Hardware</b></td><td>PCs zusammenbauen, Fehler finden und beheben</td></tr>
+<tr><td><b>Systeme</b></td><td>Windows, macOS, Ubuntu</td></tr>
+<tr><td><b>Netzwerk</b></td><td>Router, Switches, DNS, DHCP, Packet Tracer</td></tr>
+<tr><td><b>Server</b></td><td>eigener Testserver mit Ubuntu und Apache 2</td></tr>
+<tr><td><b>Gelernt</b></td><td>Kurs zu CompTIA Network+ abgeschlossen</td></tr>
+<tr><td><b>Lerne gerade</b></td><td>Linux+, Python</td></tr>
+<tr><td><b>Ziel</b></td><td>Security+ bis Ende 2027</td></tr>
+</table>
 
 ## Kontakt
 
