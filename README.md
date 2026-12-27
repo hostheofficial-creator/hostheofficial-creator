@@ -4,7 +4,9 @@
 
 Sieben Jahre lang habe ich in der Gastronomie gearbeitet, auch als Küchenchef. Seit September 2026 mache ich die Ausbildung zum IT-Techniker am Schulzentrum Fohnsdorf. Ich will verstehen, wie etwas zusammenhängt, und bleibe dran, bis es läuft.
 
-**Ich suche eine Stelle als IT- oder Netzwerktechniker im Raum Graz.**
+**Ich suche eine Stelle als IT- oder Netzwerktechniker im Raum Graz: Praktikum ab sofort, Anstellung ab Juli 2027.**
+
+🌐 **Meine Website: [hossein.online](https://hossein.online)**
 
 ## Meine Projekte
 
@@ -48,7 +50,9 @@ Graz, Österreich · Deutsch C1, Englisch C1 · [hossein.hosseini.it@outlook.com
 
 I spent seven years working in restaurants, including as a head chef. Since September 2026 I have been training as an IT technician at Schulzentrum Fohnsdorf. I want to understand how things fit together, and I keep at it until they work.
 
-**I'm looking for a job as an IT or network technician in the Graz area.**
+**I'm looking for a job as an IT or network technician in the Graz area: internship from now on, employment from July 2027.**
+
+🌐 **My website: [hossein.online](https://hossein.online)**
 
 - **SysSnap** reads a PC's hardware, Windows, network and security details in a few seconds, with no installation and no admin rights.
 - **Helios** is my own AI assistant. It runs entirely on my PC and understands text and speech. In development.
