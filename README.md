@@ -25,7 +25,7 @@ Sieben Jahre lang habe ich in der Gastronomie gearbeitet, auch als Küchenchef. 
 </tr>
 </table>
 
-Der Code ist im Moment noch privat. Gebaut habe ich die Projekte mit Unterstützung von Claude.
+Der Code meiner Website und des kleinen Helios, der dort Fragen beantwortet, ist öffentlich: [hossein-online](https://github.com/hostheofficial-creator/hossein-online). Der Code der anderen Projekte ist im Moment noch privat. Gebaut habe ich die Projekte mit Unterstützung von Claude.
 
 ## Was ich kann
 
@@ -58,7 +58,7 @@ I spent seven years working in restaurants, including as a head chef. Since Sept
 - **Helios** is my own AI assistant. It runs entirely on my PC and understands text and speech. In development.
 - **Price watcher** looks for the best graphics card prices every day and sends them to Telegram. It runs on GitHub.
 
-The code is still private for now. I built the projects with help from Claude.
+The code of my website and of the small Helios that answers questions there is public: [hossein-online](https://github.com/hostheofficial-creator/hossein-online). The code of the other projects is still private for now. I built the projects with help from Claude.
 
 **What I can do:** build and repair PCs, Windows, macOS, Ubuntu, routers, switches, DNS, DHCP, Packet Tracer, Apache 2. I have completed a course for CompTIA Network+ and I'm learning Linux+ and Python. My goal is Security+ by the end of 2027.
 
